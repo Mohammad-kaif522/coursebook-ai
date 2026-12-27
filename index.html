@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coursebook - AI &amp; Data Science syllabus assistant</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23135348'/><path d='M8 9c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z' fill='none' stroke='white' stroke-width='2'/></svg>">
+<style>
+:root{--bg:#f6f6f0;--panel:#fff;--ink:#1c2f2a;--muted:#5a6b65;--line:#d9dfd5;--brand:#135348;--brand-ink:#fff;--soft:#e8eee4;--warn-bg:#fff5dc;--warn:#6f5000;--err-bg:#fdecea;--err:#8c1d18;--mark:#fff3bf;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#121a18;--panel:#1a2522;--ink:#e6ece8;--muted:#a2b2ab;--line:#2e3d38;--brand:#7cc7b4;--brand-ink:#0d1f1a;--soft:#24332e;--warn-bg:#3a3014;--warn:#f0d48a;--err-bg:#40201e;--err:#f5b5b0;--mark:#4a4218;color-scheme:dark}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:grid;grid-template-columns:260px minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);height:100dvh}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;border-radius:9px}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid color-mix(in srgb,var(--brand) 55%,transparent);outline-offset:2px}
+a{color:var(--brand)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+header{grid-column:1/-1;display:flex;align-items:center;gap:10px;padding:10px 18px;background:var(--panel);border-bottom:1px solid var(--line)}
+header strong{font-size:18px;letter-spacing:-.3px}
+header .sub{color:var(--muted);font-size:13px;margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn{border:1px solid var(--line);padding:6px 13px;font-size:14px;background:var(--panel);text-decoration:none;color:var(--ink);border-radius:9px;white-space:nowrap}
+.btn:hover:not(:disabled){background:var(--soft)}
+.btn.main{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.btn.main:hover{background:color-mix(in srgb,var(--brand) 88%,black)}
+aside{border-right:1px solid var(--line);padding:16px 12px;overflow:auto;font-size:14px}
+aside h2{font-size:13px;margin:0 8px 8px;color:var(--muted);font-weight:600}
+aside button{display:block;width:100%;text-align:left;padding:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+aside button:hover,aside button[aria-current=true]{background:var(--soft)}
+aside p{margin:0 8px;color:var(--muted)}
+main{display:flex;flex-direction:column;min-height:0;min-width:0}
+#log{flex:1;overflow-y:auto;padding:24px 20px 12px;scroll-behavior:smooth}
+#log>*{max-width:820px;margin-inline:auto}
+#empty{padding-top:5vh}
+#empty h1{font:600 clamp(26px,4vw,36px)/1.2 Georgia,"Times New Roman",serif;margin:0 0 8px;letter-spacing:-.5px}
+#empty p{color:var(--muted);margin:0 0 22px;max-width:60ch}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.ideas button{border:1px solid var(--line);background:var(--panel);padding:12px 14px;text-align:left;border-radius:12px;line-height:1.4}
+.ideas button:hover{border-color:var(--brand)}
+.q{display:flex;justify-content:flex-end;margin:20px auto 12px}
+.q>div{background:var(--brand);color:var(--brand-ink);padding:10px 16px;border-radius:18px 18px 5px 18px;max-width:82%;overflow-wrap:anywhere;white-space:pre-wrap}
+.a{background:var(--panel);border:1px solid var(--line);border-radius:5px 18px 18px 18px;padding:16px 20px 10px;overflow-wrap:anywhere}
+.a.flash{animation:flash 1.4s}
+@keyframes flash{30%{background:var(--mark)}}
+.ctx{font-size:13px;color:var(--muted);margin:0 0 8px}
+.note{background:var(--warn-bg);color:var(--warn);border-radius:9px;padding:8px 12px;font-size:14px;margin:0 0 12px}
+.a.err{background:var(--err-bg);color:var(--err);border-color:transparent}
+.md>:first-child{margin-top:0}
+.md p{margin:0 0 12px}
+.md ul,.md ol{margin:0 0 12px;padding-left:22px}
+.md li{margin:4px 0}
+.md h3{font-size:16.5px;margin:16px 0 6px}
+.md code{background:var(--soft);padding:1px 5px;border-radius:5px;font-size:.92em}
+.scroll{overflow-x:auto;margin:0 0 14px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.45}
+th,td{padding:9px 12px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:normal}
+.scroll table.wide{min-width:560px}
+tr:last-child td{border-bottom:0}
+th{background:var(--soft);font-weight:600}
+.cite{font-size:12px;font-weight:600;line-height:1;padding:3px 6px;margin:0 1px 0 3px;background:var(--soft);color:var(--brand);border-radius:6px;vertical-align:2px}
+.cite:hover{background:var(--brand);color:var(--brand-ink)}
+.bar{display:flex;gap:6px;align-items:center;border-top:1px solid var(--line);margin-top:4px;padding-top:6px;font-size:14px;color:var(--muted)}
+.bar .btn{border:0;background:none;color:var(--muted);padding:5px 9px}
+.bar .btn:hover{background:var(--soft);color:var(--ink)}
+details{flex:1}
+summary{cursor:pointer;padding:5px 4px;border-radius:8px}
+.src{list-style:none;margin:6px 0 4px;padding:0}
+.src li{border-top:1px solid var(--line);padding:8px 2px}
+.src button.open{text-align:left;color:var(--ink);padding:2px 4px;font-weight:600}
+.src button.open:hover{text-decoration:underline}
+.src .p{color:var(--muted);font-weight:400}
+.src details summary{font-size:13px;color:var(--muted)}
+.src blockquote{margin:4px 0 4px 6px;padding-left:12px;border-left:3px solid var(--line);white-space:pre-wrap;font-size:13.5px;max-height:220px;overflow:auto;color:var(--muted)}
+.dots{display:flex;align-items:center;gap:10px;color:var(--muted)}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--brand);animation:b 1.1s infinite}
+.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){animation-delay:.3s}
+@keyframes b{0%,70%,100%{opacity:.25}35%{opacity:1}}
+form{padding:10px 20px 14px;background:linear-gradient(transparent,var(--bg) 16%)}
+.box{max-width:820px;margin:auto;display:flex;align-items:flex-end;gap:8px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:8px}
+.box:focus-within{border-color:var(--brand);box-shadow:0 0 0 2px color-mix(in srgb,var(--brand) 35%,transparent)}
+.box textarea:focus-visible{outline:0}
+textarea{flex:1;min-width:0;font:inherit;color:inherit;background:none;border:0;outline:0;resize:none;padding:7px 8px;max-height:150px;line-height:1.45}
+.box .btn.main{padding:8px 18px}
+#mode{max-width:820px;margin:7px auto 0;font-size:12.5px;color:var(--muted);text-align:center}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(720px,100vw);height:100dvh;max-height:none;max-width:none;background:var(--panel);color:var(--ink);box-shadow:-12px 0 40px #0003}
+dialog::backdrop{background:#0006}
+dialog[open]{display:flex;flex-direction:column}
+.vh{display:flex;align-items:center;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.vh b{margin-right:auto}
+.vb{flex:1;overflow:auto;background:var(--soft);padding:14px;text-align:center}
+.vb img{width:100%;max-width:900px;background:#fff;border-radius:4px;box-shadow:0 2px 12px #0002}
+#menu{display:none}
+@media(max-width:860px){
+ body{grid-template-columns:minmax(0,1fr)}
+ aside{display:none;position:fixed;inset:54px 25% 0 0;background:var(--panel);z-index:5;box-shadow:10px 0 30px #0002}
+ aside.show{display:block}
+ #menu{display:block;padding:6px 10px}
+ header{padding:9px 12px}.sub,#pdf{display:none}header strong{margin-right:auto}
+ #log{padding:16px 12px 8px}form{padding:8px 12px 10px}.a{padding:14px 14px 8px}.q>div{max-width:90%}
+ .btn{padding:7px 11px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+ <button id="menu" class="btn" aria-expanded="false" aria-controls="chats">Chats</button>
+ <strong>Coursebook</strong>
+ <span class="sub">Anna University R2021, B.Tech AI and Data Science</span>
+ <a id="pdf" class="btn" href="/pdf" target="_blank" rel="noopener">Full PDF</a>
+ <button id="clear" class="btn" disabled>Clear</button>
+ <button id="new" class="btn main">New chat</button>
+</header>
+<aside id="chats" aria-label="Your chats"><h2>Your chats</h2><div id="list"></div></aside>
+<main>
+ <div id="log" role="log" aria-live="polite" aria-label="Conversation" tabindex="-1">
+  <section id="empty">
+   <h1>What would you like to know about your syllabus?</h1>
+   <p>Answers come only from the 406-page curriculum. Select a page number in any answer to check it in the PDF.</p>
+   <div class="ideas">
+    <button>What is the difference between Machine Learning and Deep Learning?</button>
+    <button>Which subjects should I study to build an image recognition system?</button>
+    <button>What are the total credits for every semester?</button>
+    <button>Explain how LSTM is covered in the syllabus</button>
+    <button>What does Quantum Computing cover?</button>
+    <button>Which open elective helps with GRE or IELTS preparation?</button>
+   </div>
+  </section>
+ </div>
+ <form id="form">
+  <div class="box">
+   <label class="sr" for="input">Ask a question about the syllabus</label>
+   <textarea id="input" rows="1" maxlength="600" placeholder="Ask about a course, semester, credit or topic" autocomplete="off"></textarea>
+   <button class="btn main" id="send">Ask</button>
+  </div>
+  <div id="mode"></div>
+ </form>
+</main>
+<dialog id="viewer" aria-labelledby="vtitle">
+ <div class="vh"><b id="vtitle"></b>
+  <button class="btn" id="prev" aria-label="Previous page">Previous</button>
+  <button class="btn" id="next" aria-label="Next page">Next</button>
+  <a class="btn" id="vpdf" target="_blank" rel="noopener">Open in PDF</a>
+  <button class="btn" id="close">Close</button></div>
+ <div class="vb"><img id="vimg" alt=""><p id="verr" hidden>This page could not be loaded.</p></div>
+</dialog>
+<script>
+'use strict'
+const $=s=>document.querySelector(s),log=$('#log'),form=$('#form'),input=$('#input'),empty=$('#empty'),PAGES=406
+const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
+const uid=()=>crypto.randomUUID?crypto.randomUUID():Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
+const norm=q=>q.toLowerCase().replace(/[\s?.!]+/g,' ').trim()
+
+/* ---------- chats (kept in this browser tab only) ---------- */
+let chats=[],current,busy=null
+try{chats=JSON.parse(sessionStorage.getItem('chats'))||[]}catch{}
+const save=()=>{try{sessionStorage.setItem('chats',JSON.stringify(chats.slice(0,12)))}catch{}}
+function open(chat){
+ current=chat;log.querySelectorAll('.q,.a').forEach(n=>n.remove());empty.hidden=chat.turns.length>0
+ for(const t of chat.turns){addQuestion(t.q);renderAnswer(addAnswer(),t.d,t.q)}
+ $('#clear').disabled=!chat.turns.length;drawList();bottom(false)
+}
+function drawList(){
+ const box=$('#list');box.replaceChildren()
+ const used=chats.filter(c=>c.turns.length)
+ if(!used.length){box.append(el('p','','Questions you ask appear here until you close this tab.'));return}
+ for(const c of used){const b=el('button','',c.turns[0].q);b.title=c.turns[0].q;b.setAttribute('aria-current',c===current);b.onclick=()=>{if(!busy){open(c);toggle(false)}};box.append(b)}
+}
+function fresh(){
+ if(busy)busy.abort()
+ const blank=chats.find(c=>!c.turns.length)||{id:uid(),turns:[]}
+ chats=[blank,...chats.filter(c=>c!==blank)].slice(0,12);save();open(blank);input.focus()
+}
+$('#new').onclick=()=>{fresh();toggle(false)}
+$('#clear').onclick=()=>{
+ if(busy)busy.abort()
+ fetch('/clear',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({session:current.id})}).catch(()=>{})
+ chats=chats.filter(c=>c!==current);fresh()
+}
+const toggle=v=>{const s=$('#chats').classList.toggle('show',v);$('#menu').setAttribute('aria-expanded',s)}
+$('#menu').onclick=()=>toggle()
+
+/* ---------- Markdown, built as DOM nodes so model text can never become HTML ---------- */
+function inline(node,text,d){
+ for(const t of text.split(/(\*\*.+?\*\*|`[^`]+`|\[\d+\]|\*[^*\s][^*]*\*)/g)){
+  if(!t)continue
+  const ref=/^\[(\d+)\]$/.exec(t),src=ref&&(d.sources||[]).find(s=>s.id===+ref[1])
+  if(src){const b=el('button','cite','p. '+src.page);b.type='button';b.title=src.course+', '+src.section;b.setAttribute('aria-label','Open PDF page '+src.page+', '+src.course);b.onclick=()=>show(src.page);
+   const last=node.lastElementChild;if(last?.classList.contains('cite')&&last.textContent===b.textContent&&!last.nextSibling?.textContent.trim())continue
+   node.append(b)}
+  else if(ref)continue
+  else if(t.startsWith('**')&&t.length>4)inline(node.appendChild(el('strong')),t.slice(2,-2),d)
+  else if(t.startsWith('`')&&t.length>2)node.append(el('code','',t.slice(1,-1)))
+  else if(/^\*[^*]+\*$/.test(t))node.append(el('em','',t.slice(1,-1)))
+  else node.append(node.lastElementChild?.classList.contains('cite')&&node.lastChild===node.lastElementChild?t.replace(/^\s+(?=[.,;:!?)]|$)/,''):t)
+ }
+}
+const cells=l=>l.trim().replace(/^\||\|$/g,'').split('|').map(c=>c.trim())
+function markdown(box,text,d){
+ const lines=text.split('\n');let i=0
+ while(i<lines.length){
+  const l=lines[i]
+  if(!l.trim()||/^\s*([-*_])\1{2,}\s*$/.test(l)){i++;continue}
+  if(l.trim().startsWith('|')&&/^[\s|:-]+$/.test(lines[i+1]||'')&&(lines[i+1]||'').includes('-')){
+   const head=cells(l),table=el('table',head.length>2?'wide':''),tr=table.createTHead().insertRow()
+   head.forEach(c=>{const th=el('th');th.scope='col';inline(th,c,d);tr.append(th)})
+   const body=table.createTBody();i+=2
+   for(;i<lines.length&&lines[i].trim().startsWith('|');i++){const row=body.insertRow(),cs=cells(lines[i]);head.forEach((_,k)=>inline(row.insertCell(),cs[k]||'',d))}
+   const wrap=el('div','scroll');wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','Table');wrap.append(table);box.append(wrap);continue
+  }
+  const h=/^\s*#{1,6}\s+(.*)/.exec(l);if(h){inline(box.appendChild(el('h3')),h[1],d);i++;continue}
+  const item=/^(\s*)([-*•]|\d+[.)])\s+(.*)/
+  if(item.test(l)){
+   const root=el(/\d/.test(item.exec(l)[2])?'ol':'ul');if(root.tagName==='OL')root.start=parseInt(item.exec(l)[2]);let li=null,sub=null
+   for(;i<lines.length;i++){
+    const m=item.exec(lines[i])
+    if(!m){if(!lines[i].trim()&&item.test(lines[i+1]||''))continue;break}
+    if(m[1].length>=2&&li){sub||=li.appendChild(el('ul'));inline(sub.appendChild(el('li')),m[3],d)}
+    else{sub=null;li=root.appendChild(el('li'));inline(li,m[3],d)}
+   }
+   box.append(root);continue
+  }
+  const para=[];for(;i<lines.length&&lines[i].trim()&&!lines[i].trim().startsWith('|')&&!item.test(lines[i])&&!/^\s*#/.test(lines[i]);i++)para.push(lines[i].trim())
+  if(!para.length){para.push(l);i++}
+  inline(box.appendChild(el('p')),para.join(' '),d)
+ }
+}
+
+/* ---------- messages ---------- */
+const bottom=(smooth=true)=>requestAnimationFrame(()=>log.scrollTo({top:log.scrollHeight,behavior:smooth?'smooth':'instant'}))
+function addQuestion(q){const n=el('div','q');n.append(el('div','',q));log.append(n);return n}
+function addAnswer(){const n=el('article','a');n.setAttribute('aria-label','Answer');log.append(n);return n}
+function plainText(d){
+ let t=d.answer.replace(/\*\*/g,'').replace(/\s?\[(\d+)\]/g,(m,n)=>{const s=(d.sources||[]).find(s=>s.id===+n);return s?` (p. ${s.page})`:''})
+ return t+'\n\nSource: Anna University R2021 B.Tech AI and Data Science curriculum'
+}
+function retryButton(q,label){const b=el('button','btn',label);b.type='button';b.onclick=()=>{if(busy)return;const c=b.closest('.a'),t=current.turns.findIndex(t=>t.node===c);if(t>=0)current.turns.splice(t,1);c.previousElementSibling?.remove();c.remove();ask(q)};return b}
+function renderAnswer(n,d,q){
+ n.replaceChildren();n.classList.toggle('err',!!d.error)
+ if(d.error){n.append(el('p','',d.error),retryButton(q,'Try again'));return}
+ if(d.interpreted)n.append(el('p','ctx','Understood as: '+d.interpreted))
+ if(d.notice)n.append(el('p','note',d.notice+(d.kind==='degraded'?' These are the matching syllabus entries instead.':'')))
+ const md=el('div','md');markdown(md,d.answer,d);n.append(md)
+ const bar=el('div','bar'),src=d.sources||[]
+ if(src.length){
+  const box=el('details'),pages=new Set(src.map(s=>s.page));box.append(el('summary','',`Sources (${pages.size} PDF page${pages.size>1?'s':''})`))
+  const ul=el('ul','src')
+  for(const s of src){
+   const li=el('li'),b=el('button','open',s.course+', '+s.section+' ');b.type='button';b.append(el('span','p','PDF page '+(s.pages&&s.pages.length>1?s.pages[0]+'-'+s.pages.at(-1):s.page)));b.onclick=()=>show(s.page)
+   const ex=el('details');ex.append(el('summary','','Show extracted text'),el('blockquote','',s.text));li.append(b,ex);ul.append(li)
+  }
+  box.append(ul);bar.append(box)
+ }else bar.append(el('span'))
+ if(d.kind==='degraded')bar.append(retryButton(q,'Try again'))
+ if(d.kind!=='chat'){
+  const c=el('button','btn','Copy');c.type='button';c.onclick=async()=>{
+   const text=plainText(d)
+   try{await navigator.clipboard.writeText(text)}catch{const t=el('textarea');t.value=text;document.body.append(t);t.select();document.execCommand('copy');t.remove()}
+   c.textContent='Copied';setTimeout(()=>c.textContent='Copy',1600)};bar.append(c)
+ }
+ n.append(bar)
+}
+async function ask(q){
+ q=q.trim();if(!q||busy)return
+ const chat=current,twin=chat.turns.find(t=>norm(t.q)===norm(q)&&!t.d.error&&t.d.kind!=='degraded'&&!t.d.interpreted)
+ input.value='';size()
+ if(twin){const cards=[...log.querySelectorAll('.a')],c=cards[chat.turns.indexOf(twin)];c.scrollIntoView({block:'center'});c.classList.remove('flash');void c.offsetWidth;c.classList.add('flash');return}
+ empty.hidden=true;addQuestion(q);const n=addAnswer(),dots=el('div','dots');dots.append(el('i'),el('i'),el('i'),el('span','','Searching the syllabus'));n.append(dots);bottom()
+ const slow=setTimeout(()=>dots.lastChild.textContent='Writing the answer',1200),slower=setTimeout(()=>dots.lastChild.textContent='Still working, the free model is busy',9000)
+ busy=new AbortController();const mine=busy,limit=setTimeout(()=>mine.abort('timeout'),120000);$('#send').disabled=true
+ let d
+ try{
+  const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question:q,session:chat.id}),signal:mine.signal})
+  d=await r.json().catch(()=>({error:'The app sent an unreadable reply. Please try again.'}));if(!r.ok&&!d.error)d={error:'The app could not answer. Please try again.'}
+ }catch{d=mine.signal.aborted&&mine.signal.reason!=='timeout'?null:{error:mine.signal.aborted?'This took too long. Please try again.':'Cannot reach the app. Check that it is still running, then try again.'}}
+ clearTimeout(slow);clearTimeout(slower);clearTimeout(limit);if(busy===mine){busy=null;$('#send').disabled=false}
+ if(!d||current!==chat)return
+ renderAnswer(n,d,q)
+ const turn={q,d};Object.defineProperty(turn,'node',{value:n,enumerable:false})
+ if(!d.error)chat.turns.push(turn);$('#clear').disabled=!chat.turns.length
+ chats=[chat,...chats.filter(c=>c!==chat)];save();drawList()
+ n.previousElementSibling.scrollIntoView({block:'start',behavior:'smooth'});input.focus({preventScroll:true})
+}
+const size=()=>{input.style.height='auto';input.style.height=input.scrollHeight+'px'}
+input.oninput=size
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit()}}
+form.onsubmit=e=>{e.preventDefault();ask(input.value)}
+document.querySelectorAll('.ideas button').forEach(b=>b.onclick=()=>ask(b.textContent))
+
+/* ---------- PDF page viewer ---------- */
+const viewer=$('#viewer'),img=$('#vimg');let page=1
+function show(p){
+ page=Math.min(PAGES,Math.max(1,p));$('#vtitle').textContent=`PDF page ${page} of ${PAGES}`;$('#verr').hidden=true;img.hidden=false;img.alt='Curriculum PDF page '+page
+ img.src='/page/'+page+'.png';$('#vpdf').href='/pdf#page='+page;$('#prev').disabled=page<2;$('#next').disabled=page>=PAGES;$('.vb').scrollTop=0
+ if(!viewer.open)viewer.showModal()
+}
+img.onerror=()=>{img.hidden=true;$('#verr').hidden=false}
+$('#prev').onclick=()=>show(page-1);$('#next').onclick=()=>show(page+1);$('#close').onclick=()=>viewer.close()
+viewer.onclick=e=>{if(e.target===viewer)viewer.close()}
+viewer.onkeydown=e=>{if(e.key==='ArrowLeft')show(page-1);if(e.key==='ArrowRight')show(page+1)}
+
+fetch('/model').then(r=>r.json()).then(m=>$('#mode').textContent=m.ready?'Your question and the matching syllabus passages are sent to Groq ('+m.model.split('/').pop()+') to write the answer.':'No Groq key is set, so written explanations are unavailable. Exact lookups and passage search still work.').catch(()=>{})
+chats.length?open(chats[0]):fresh()
+</script>
+</body>
+</html>

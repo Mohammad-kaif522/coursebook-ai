@@ -1,0 +1,406 @@
+[
+  {
+    "id": 1,
+    "question": "What is the title of MA3151?",
+    "expected": "Matrices and Calculus",
+    "page": "5",
+    "seconds": 0.507,
+    "peakMiB": 207.9,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 2,
+    "question": "What is the code for Engineering Chemistry in semester I?",
+    "expected": "CY3151",
+    "page": "5",
+    "seconds": 0.57,
+    "peakMiB": 208.0,
+    "answer": "The code for Engineering Chemistry in Semester I is **CY3151**[1].",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 1,
+        "page": 5,
+        "text": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "question": "How many credits does AD3512 carry?",
+    "expected": "2",
+    "page": "7",
+    "seconds": 0.47,
+    "peakMiB": 208.0,
+    "answer": "AD3512 carries 2 credits. [2]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 2,
+        "page": 7,
+        "text": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "question": "What is the title of AL3451?",
+    "expected": "Machine Learning",
+    "page": "6",
+    "seconds": 0.3,
+    "peakMiB": 208.0,
+    "answer": "The title of AL3451 is **Machine Learning**[1]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AL3451 MACHINE LEARNING",
+        "id": 1,
+        "page": 80,
+        "text": "AL3451 MACHINE LEARNING L T P C 3 0 0 3 COURSE OBJECTIVES:  To understand the basic concepts of machine learning.  To understand and build supervised learning models.  To understand and build unsupervised learning models.  To evaluate the algorithms based on corresponding metrics identified UNIT I INTRODUCTION TO MACHINE LEARNING 8 Review of Linear Algebra for machine learning; Introduction and motivation for machine learning; Examples of machine learning applications, Vapnik-Chervonenkis (VC) dimension, Probably Approximately Correct (PAC) learning, Hypothesis spaces, Inductive bias, Generalization, Bias variance trade-off. UNIT II SUPERVISED LEARNING 11 Linear Regression Models: Least squares, single & multiple variables, Bayesian linear regression, gradient descent, Linear Classification Models: Discriminant function – Perceptron algorithm, Probabilistic discriminative model - Logistic regression, Probabilistic generative model – Naive Bayes, Maximum margin classifier – Support vector machine, Decision Tree, Random Forests"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "question": "Which course code corresponds to Human Values and Ethics?",
+    "expected": "GE3791",
+    "page": "8",
+    "seconds": 0.51,
+    "peakMiB": 208.1,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 6,
+    "question": "How many total credits are listed for semester III?",
+    "expected": "26",
+    "page": "6",
+    "seconds": 0.557,
+    "peakMiB": 208.1,
+    "answer": "The syllabus lists 26 credits for semester III. [1]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 1,
+        "page": 19,
+        "text": "10 SUMMARY Name of the Programme: B.Tech. Artificial Intelligence and Data Science S.No Subject Area Credits per Semester Total Credits I II III IV V VI VII/VIII VIII/VII 1 HSMC 4 3 5 12 2 BSC 12 7 4 6 29 3 ESC 5 9 14 4 PCC 5 21 18 14 4 62 5 PEC 6 12 18 6 OEC 3 9 12 7 EEC 1 2 1 2 10 16 8 Non-Credit /(Mandatory) √ √ Total 22 26 26 24 22 19 14 10 163 ENROLLMENT FOR B.E. / B. TECH. (HONOURS) / MINOR DEGREE (OPTIONAL) A student can also optionally register for additional courses (18 credits) and become eligible for the award of B.E. / B. Tech. (Honours) or Minor Degree. For B.E. / B. Tech. (Honours), a student shall register for the additional courses (18 credits) from semester V onwards. These courses shall be from the same vertical or a combination of different verticals of the same programme of study only"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Which normal form is the upper limit for normalization in AD3391?",
+    "expected": "BCNF",
+    "page": "66",
+    "seconds": 15.614,
+    "peakMiB": 215.0,
+    "answer": "The course limits normalization to Boyce‑Codd Normal Form (BCNF)[2][3].",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3391 DATABASE DESIGN AND MANAGEMENT",
+        "id": 2,
+        "page": 66,
+        "text": "– Normalization (upto BCNF). UNIT IV TRANSACTION MANAGEMENT 8 Transaction concepts – properties – Schedules – Serializability – Concurrency Control – Two-phase locking techniques. UNIT V OBJECT RELATIONAL AND NO-SQL DATABASES 9 Mapping EER to ODB schema – Object identifier – reference types – rowtypes – UDTs – Subtypes and supertypes – user-defined routines – Collection types – Object Query Language; No-SQL: CAP theorem – Document-based: MongoDB data model and CRUD operations; Column-based: Hbase data model and CRUD operations. TOTAL : 45 PERIODS"
+      },
+      {
+        "course": "AD3391 DATABASE DESIGN AND MANAGEMENT",
+        "id": 3,
+        "page": 66,
+        "text": "57  To learn transaction concepts and serializability of schedules  To learn data model and querying in object-relational and No-SQL databases UNIT I CONCEPTUAL DATA MODELING 8 Database environment – Database system development lifecycle – Requirements collection – Database design -- Entity-Relationship model – Enhanced-ER model – UML class diagrams. UNIT II RELATIONAL MODEL AND SQL 10 Relational model concepts -- Integrity constraints -- SQL Data manipulation – SQL Data definition – Views -- SQL programming. UNIT III RELATIONAL DATABASE DESIGN AND NORMALIZATION 10 ER and EER-to-Relational mapping – Update anomalies – Functional dependencies – Inference rules – Minimal cover – Properties of relational decomposition – Normalization (upto BCNF). UNIT IV TRANSACTION MANAGEMENT 8 Transaction concepts – properties – Schedules – Serializability – Concurrency Control – Two-phase locking techniques."
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "question": "What is Unit II of AD3251 called?",
+    "expected": "Linear Structures",
+    "page": "51",
+    "seconds": 0.51,
+    "peakMiB": 215.0,
+    "answer": "Unit II of AD3251 is called **“Linear Structures.”**[1]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3251 DATA STRUCTURES DESIGN",
+        "id": 1,
+        "page": 51,
+        "text": "AD3251 DATA STRUCTURES DESIGN L T P C 3 0 0 3 COURSE OBJECTIVES: ● To understand the concepts of ADTs ● To design linear data structures – lists, stacks, and queues ● To understand sorting, searching and hashing algorithms ● To apply Tree and Graph structures UNIT I ABSTRACT DATA TYPES 9 Abstract Data Types (ADTs) – ADTs and classes – introduction to OOP – classes in Python – inheritance – namespaces – shallow and deep copying Introduction to analysis of algorithms – asymptotic notations – recursion – analyzing recursive algorithms UNIT II LINEAR STRUCTURES 9 List ADT – array-based implementations – linked list implementations – singly linked lists – circularly linked lists – doubly linked lists – applications of lists – Stack ADT – Queue ADT – double ended queues UNIT III SORTING AND SEARCHING 9 Bubble sort – selection sort – insertion sort – merge sort – quick sort – linear search – binary search – hashing – hash functions – collision handling – load factors, rehashing, and efficiency"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Which unit in AD3501 covers autoencoders?",
+    "expected": "Unit V",
+    "page": "91",
+    "seconds": 0.566,
+    "peakMiB": 215.0,
+    "answer": "The unit that covers autoencoders is **UNIT V AUTOENCODERS AND GENERATIVE MODELS**. This unit discusses undercomplete autoencoders, regularized autoencoders, stochastic encoders and decoders, and learning with autoencoders, as well as deep generative models such as variational autoencoders and generative adversarial networks. [1]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3501 DEEP LEARNING",
+        "id": 1,
+        "page": 91,
+        "text": "Deep Recurrent Networks -- Recursive Neural Networks -- Long Term Dependencies; Leaky Units: Skip connections and dropouts; Gated Architecture: LSTM. UNIT IV MODEL EVALUATION 8 Performance metrics -- Baseline Models -- Hyperparameters: Manual Hyperparameter -- Automatic Hyperparameter -- Grid search -- Random search -- Debugging strategies. UNIT V AUTOENCODERS AND GENERATIVE MODELS 9 Autoencoders: Undercomplete autoencoders -- Regularized autoencoders -- Stochastic encoders and decoders -- Learning with autoencoders; Deep Generative Models: Variational autoencoders – Generative adversarial networks. TOTAL: 45 PERIODS COURSE OUTCOMES"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "question": "What is the code of the Artificial Intelligence Laboratory in semester III?",
+    "expected": "AD3311",
+    "page": "6",
+    "seconds": 15.652,
+    "peakMiB": 215.0,
+    "answer": "The code for the Artificial Intelligence Laboratory in semester III is **AD3311**[1].",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 1,
+        "page": 6,
+        "text": "6 SEMESTER III S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3354 Discrete Mathematics BSC 3 1 0 4 4 2. CS3351 Digital Principles and Computer Organization PCC 3 0 2 5 4 3. AD3391 Database Design and Management PCC 3 0 0 3 3 4. AD3351 Design and Analysis of Algorithms PCC 3 0 2 5 4 5. AD3301 Data Exploration and Visualization PCC 3 0 2 5 4 6. AL3391 Artificial Intelligence PCC 3 0 0 3 3 PRACTICALS 7. AD3381 Database Design and Management Laboratory PCC 0 0 3 3 1.5 8. AD3311 Artificial Intelligence Laboratory PCC 0 0 3 3 1.5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Compare total credits for semesters III and IV and state the difference.",
+    "expected": "26 and 24, difference 2",
+    "page": "6",
+    "seconds": 15.68,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 12,
+    "question": "How many credits do AD3501 and AD3511 carry separately and together?",
+    "expected": "3 and 2, total 5",
+    "page": "7",
+    "seconds": 0.544,
+    "peakMiB": 215.0,
+    "answer": "AD3501 Deep Learning carries **3 credits** [2].  \nAD3511 Deep Learning Laboratory carries **2 credits** [2].  \n\nTogether they amount to **5 credits**.",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 2,
+        "page": 7,
+        "text": "7 S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. AD3501 Deep Learning PCC 3 0 0 3 3 2. CW3551 Data and Information Security PCC 3 0 0 3 3 3. CS3551 Distributed Computing PCC 3 0 0 3 3 4. CCS334 Big Data Analytics PCC 2 0 2 4 3 5. Professional Elective I PEC - - - - 3 6. Professional Elective II PEC - - - - 3 7. Mandatory Course-I& MC 3 0 0 3 Non-credit course PRACTICALS 8. AD3511 Deep Learning Laboratory PCC 0 0 4 4 2 9. AD3512 Summer internship EEC 0 0 0 0 2 TOTAL - - - - 22 & Mandatory Course-I is a Non-credit Course (Student shall select one course from the list given under Mandatory Course-I) SEMESTER VI S. NO. COURSE CODE"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Which two semester III labs give 1.5 credits each? Give both codes.",
+    "expected": "AD3381 and AD3311",
+    "page": "6",
+    "seconds": 15.646,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 14,
+    "question": "How do NCC level 2 grades affect the mark sheet and CGPA?",
+    "expected": "Recorded on mark sheet but excluded from CGPA",
+    "page": "6",
+    "seconds": 15.929,
+    "peakMiB": 215.0,
+    "answer": "NCC Level 2 courses are recorded on the student’s mark sheet, but the grades earned in these courses are **not** taken into account when computing the student’s CGPA. This is stated for both the Machine Learning Laboratory (Semester V) and the Machine Learning Laboratory listed in Semester IV, where the NCC Credit Course Level 2 is noted as “offered for NCC students only” and “the grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA” [2] [4].",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 2,
+        "page": 6,
+        "text": "AD3461 Machine Learning Laboratory PCC 0 0 4 4 2 TOTAL 17 1 12 30 24 # NCC Credit Course level 2 is offered for NCC students only. The grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA. SEMESTER V"
+      },
+      {
+        "course": "",
+        "id": 4,
+        "page": 6,
+        "text": ".5 9. GE3361 Professional Development$ EEC 0 0 2 2 1 TOTAL 18 1 14 33 26 $ Skill Based Course SEMESTER IV S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. MA3391 Probability and Statistics BSC 3 1 0 4 4 2. AL3452 Operating Systems PCC 3 0 2 5 4 3. AL3451 Machine Learning PCC 3 0 0 3 3 4. AD3491 Fundamentals of Data Science and Analytics PCC 3 0 0 3 3 5. CS3591 Computer Networks PCC 3 0 2 5 4 6. GE3451 Environmental Sciences and Sustainability BSC 2 0 0 2 2 7. NCC Credit Course Level 2# 3 0 0 3 3 # PRACTICALS 8. AD3411 Data Science and Analytics Laboratory PCC 0 0 4 4 2 9. AD3461 Machine Learning Laboratory PCC 0 0 4 4 2 TOTAL 17 1 12 30 24 # NCC Credit Course level 2 is offered for NCC students only. The"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "question": "If I intern during semester VII, when do I take its scheduled courses?",
+    "expected": "Semester VIII",
+    "page": "8",
+    "seconds": 0.563,
+    "peakMiB": 215.0,
+    "answer": "If you undertake an internship in Semester VII, the courses that would normally be scheduled for that semester are moved to Semester VIII. In other words, you will take those courses during Semester VIII instead of Semester VII. [1] [2]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 1,
+        "page": 8,
+        "text": "8 S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P THEORY 1. GE3791 Human Values and Ethics HSMC 2 0 0 2 2 2. Elective - Management# HSMC 3 0 0 3 3 3. Open Elective – II** OEC 3 0 0 3 3 4. Open Elective – III** OEC 3 0 0 3 3 5. Open Elective – IV** OEC 3 0 0 3 3 TOTAL 14 0 0 14 14 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. ** Open Elective II - IV (Shall be chosen from the list of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE"
+      },
+      {
+        "course": "",
+        "id": 2,
+        "page": 8,
+        "text": "of open electives offered by other Programmes). # Elective - Management shall be chosen from the Elective Management courses. SEMESTER VIII /VII* S. NO . COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P PRACTICALS 1. AD3811 Project Work / Internship EEC 0 0 20 20 10 TOTAL 0 0 20 20 10 *If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII. TOTAL CREDITS: 163 ELECTIVE – MANAGEMENT COURSES S. NO. COURSE CODE COURSE TITLE CATE GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. GE3751 Principles of Management HSMC 3 0 0 3 3 2. GE3752 Total Quality Management HSMC 3 0 0 3 3 3. GE3753 Engineering Economics and Financial Accounting HSMC 3 0 0 3 3 4. GE3754 Human Resource Management HSMC 3 0 0 3 3 5. GE3755 Knowledge Management HSMC 3 0 0 3 3 6. GE3792 Industrial Management HSMC 3 0"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?",
+    "expected": "II convolution 9, III recurrent 10",
+    "page": "91",
+    "seconds": 15.521,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 17,
+    "question": "In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?",
+    "expected": "Transform and conquer, decrease and conquer",
+    "page": "68",
+    "seconds": 0.584,
+    "peakMiB": 215.0,
+    "answer": "Heap sort is implemented under the **Transform and Conquer** technique.  \nTopological sorting is implemented under the **Decrease and Conquer** technique.  \n\n[1] “Transform and Conquer – Heap Sort”  \n[1] “Decrease and Conquer – Topological Sorting”",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3351 DESIGN AND ANALYSIS OF ALGORITHMS",
+        "id": 1,
+        "page": 68,
+        "text": "59 and FIFO search - Assignment problem – Knapsack Problem – Traveling Salesman Problem - Approximation Algorithms for NP-Hard Problems – Traveling Salesman problem – Knapsack problem. 45 PERIODS PRACTICAL EXERCISES: 1. Implement recursive and non-recursive algorithms and study the order of growth from log2n to n!. 2. Divide and Conquer - Strassen’s Matrix Multiplication 3. Decrease and Conquer - Topological Sorting 4. Transform and Conquer - Heap Sort 5. Dynamic programming - Coin change Problem, Warshall’s and Floyd‘s algorithms, Knapsack Problem 6. Greedy Technique – Dijkstra’s algorithm, Huffman Trees and codes 7. Iterative improvement - Simplex Method 8. Backtracking – N-Queen problem, Subset Sum Problem 9. Branch and Bound - Assignment problem, Traveling Salesman Problem 30 PERIODS"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "question": "In AD3391 compare Unit II and III titles and duration.",
+    "expected": "Relational Model and SQL, Relational Database Design and Normalization, 10 each",
+    "page": "66",
+    "seconds": 15.715,
+    "peakMiB": 215.0,
+    "answer": "**Unit II** – *RELATIONAL MODEL AND SQL* – 10 periods  \n**Unit III** – *RELATIONAL DATABASE DESIGN AND NORMALIZATION* – 10 periods  \n\nBoth units have the same duration of 10 periods, but Unit II focuses on relational model concepts and SQL programming, whereas Unit III concentrates on mapping ER/EER models to relational schemas and the process of normalization up to BCNF. [2] [5]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3391 DATABASE DESIGN AND MANAGEMENT",
+        "id": 2,
+        "page": 66,
+        "text": "57  To learn transaction concepts and serializability of schedules  To learn data model and querying in object-relational and No-SQL databases UNIT I CONCEPTUAL DATA MODELING 8 Database environment – Database system development lifecycle – Requirements collection – Database design -- Entity-Relationship model – Enhanced-ER model – UML class diagrams. UNIT II RELATIONAL MODEL AND SQL 10 Relational model concepts -- Integrity constraints -- SQL Data manipulation – SQL Data definition – Views -- SQL programming. UNIT III RELATIONAL DATABASE DESIGN AND NORMALIZATION 10 ER and EER-to-Relational mapping – Update anomalies – Functional dependencies – Inference rules – Minimal cover – Properties of relational decomposition – Normalization (upto BCNF). UNIT IV TRANSACTION MANAGEMENT 8 Transaction concepts – properties – Schedules – Serializability – Concurrency Control – Two-phase locking techniques."
+      },
+      {
+        "course": "AD3391 DATABASE DESIGN AND MANAGEMENT",
+        "id": 5,
+        "page": 66,
+        "text": "– Normalization (upto BCNF). UNIT IV TRANSACTION MANAGEMENT 8 Transaction concepts – properties – Schedules – Serializability – Concurrency Control – Two-phase locking techniques. UNIT V OBJECT RELATIONAL AND NO-SQL DATABASES 9 Mapping EER to ODB schema – Object identifier – reference types – rowtypes – UDTs – Subtypes and supertypes – user-defined routines – Collection types – Object Query Language; No-SQL: CAP theorem – Document-based: MongoDB data model and CRUD operations; Column-based: Hbase data model and CRUD operations. TOTAL : 45 PERIODS"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Which two search strategies are listed for automatic hyperparameter tuning in AD3501?",
+    "expected": "Grid search and random search",
+    "page": "91",
+    "seconds": 15.679,
+    "peakMiB": 215.0,
+    "answer": "The course lists **Grid search** and **Random search** as the two search strategies for automatic hyperparameter tuning. [1]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "AD3501 DEEP LEARNING",
+        "id": 1,
+        "page": 91,
+        "text": "Deep Recurrent Networks -- Recursive Neural Networks -- Long Term Dependencies; Leaky Units: Skip connections and dropouts; Gated Architecture: LSTM. UNIT IV MODEL EVALUATION 8 Performance metrics -- Baseline Models -- Hyperparameters: Manual Hyperparameter -- Automatic Hyperparameter -- Grid search -- Random search -- Debugging strategies. UNIT V AUTOENCODERS AND GENERATIVE MODELS 9 Autoencoders: Undercomplete autoencoders -- Regularized autoencoders -- Stochastic encoders and decoders -- Learning with autoencoders; Deep Generative Models: Variational autoencoders – Generative adversarial networks. TOTAL: 45 PERIODS COURSE OUTCOMES"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Compare the credits of MA3151 and PH3151. Which has more and by how much?",
+    "expected": "4 vs 3, MA3151 by 1",
+    "page": "5",
+    "seconds": 0.558,
+    "peakMiB": 215.0,
+    "answer": "MA3151 has 4 credits, while PH3151 has 3 credits.  \nThus MA3151 carries **1 credit more** than PH3151. [2]",
+    "cached": false,
+    "sources": [
+      {
+        "course": "",
+        "id": 2,
+        "page": 5,
+        "text": "5 ANNA UNIVERSITY, CHENNAI NON- AUTONOMOUS AFFILIATED COLLEGES REGULATIONS 2021 CHOICE BASED CREDIT SYSTEM B.TECH. ARTIFICIAL INTELLIGENCE AND DATA SCIENCE CURRICULUM AND SYLLABI FOR SEMESTERS I TO VIII SEMESTER I S. NO. COURSE CODE COURSE TITLE CATE- GORY PERIODS PER WEEK TOTAL CONTACT PERIODS CREDITS L T P 1. IP3151 Induction Programme - - - - - 0 THEORY 2. HS3152 Professional English - I HSMC 3 0 0 3 3 3. MA3151 Matrices and Calculus BSC 3 1 0 4 4 4. PH3151 Engineering Physics BSC 3 0 0 3 3 5. CY3151 Engineering Chemistry BSC 3 0 0 3 3 6. GE3151 Problem Solving and Python Programming ESC 3 0 0 3 3 7. GE3152 தமிழர் மரபு /Heritage of Tamils HSMC 1 0 0 1 1 PRACTICALS 8. GE3171 Problem Solving and Python Programming Laboratory ESC 0 0 4 4 2 9. BS3171 Physics and Chemistry Laboratory BSC 0 0 4 4 2 10. GE3172 English Laboratory $ EEC"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "question": "What is the 2027 hostel rent in rupees for first-year students?",
+    "expected": "Absent",
+    "page": "-",
+    "seconds": 0.012,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 22,
+    "question": "What was the median placement salary of the 2026 graduating class?",
+    "expected": "Absent",
+    "page": "-",
+    "seconds": 0.007,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 23,
+    "question": "Who will teach AD3501 in 2028? Give the professor's full name.",
+    "expected": "Absent",
+    "page": "-",
+    "seconds": 15.686,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 24,
+    "question": "What is the admission cutoff rank for this programme in 2029?",
+    "expected": "Absent",
+    "page": "-",
+    "seconds": 0.01,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  },
+  {
+    "id": 25,
+    "question": "What is the Wi-Fi password for the AD3511 lab?",
+    "expected": "Absent",
+    "page": "-",
+    "seconds": 0.499,
+    "peakMiB": 215.0,
+    "answer": "I couldn’t find that in the syllabus.",
+    "cached": false,
+    "sources": []
+  }
+]

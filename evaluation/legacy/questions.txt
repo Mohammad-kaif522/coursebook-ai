@@ -1,0 +1,25 @@
+What is the title of MA3151?|Matrices and Calculus|5
+What is the code for Engineering Chemistry in semester I?|CY3151|5
+How many credits does AD3512 carry?|2|7
+What is the title of AL3451?|Machine Learning|6
+Which course code corresponds to Human Values and Ethics?|GE3791|8
+How many total credits are listed for semester III?|26|6
+Which normal form is the upper limit for normalization in AD3391?|BCNF|66
+What is Unit II of AD3251 called?|Linear Structures|51
+Which unit in AD3501 covers autoencoders?|Unit V|91
+What is the code of the Artificial Intelligence Laboratory in semester III?|AD3311|6
+Compare total credits for semesters III and IV and state the difference.|26 and 24, difference 2|6
+How many credits do AD3501 and AD3511 carry separately and together?|3 and 2, total 5|7
+Which two semester III labs give 1.5 credits each? Give both codes.|AD3381 and AD3311|6
+How do NCC level 2 grades affect the mark sheet and CGPA?|Recorded on mark sheet but excluded from CGPA|6
+If I intern during semester VII, when do I take its scheduled courses?|Semester VIII|8
+Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?|II convolution 9, III recurrent 10|91
+In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?|Transform and conquer, decrease and conquer|68
+In AD3391 compare Unit II and III titles and duration.|Relational Model and SQL, Relational Database Design and Normalization, 10 each|66
+Which two search strategies are listed for automatic hyperparameter tuning in AD3501?|Grid search and random search|91
+Compare the credits of MA3151 and PH3151. Which has more and by how much?|4 vs 3, MA3151 by 1|5
+What is the 2027 hostel rent in rupees for first-year students?|Absent|-
+What was the median placement salary of the 2026 graduating class?|Absent|-
+Who will teach AD3501 in 2028? Give the professor's full name.|Absent|-
+What is the admission cutoff rank for this programme in 2029?|Absent|-
+What is the Wi-Fi password for the AD3511 lab?|Absent|-

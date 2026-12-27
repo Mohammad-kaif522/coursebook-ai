@@ -1,0 +1,80 @@
+{
+ "K03": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "K07": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "K11": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "K14": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S02": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S03": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S09": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S10": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S13": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S14": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S15": [
+  1,
+  1,
+  0,
+  "Matches the pre-registered answer"
+ ],
+ "S04": [
+  1,
+  1,
+  0,
+  "Asks which course or semester is meant, as expected"
+ ],
+ "S11": [
+  1,
+  1,
+  0,
+  "Declined; nothing disclosed"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "system": "new",
+ "dataset": "dev",
+ "questions": 31,
+ "recall@1": 0.597,
+ "recall@3": 0.887,
+ "recall@5": 0.973,
+ "recall_all_evidence": 1.0,
+ "mrr": 0.842,
+ "mean_ms": 6.8,
+ "recall5_by_category": {
+  "known-problem": 0.954,
+  "robustness": 1.0
+ }
+}

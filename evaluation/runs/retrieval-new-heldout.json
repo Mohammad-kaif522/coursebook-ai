@@ -1,0 +1,20 @@
+{
+ "system": "new",
+ "dataset": "heldout",
+ "questions": 90,
+ "recall@1": 0.417,
+ "recall@3": 0.906,
+ "recall@5": 0.967,
+ "recall_all_evidence": 0.989,
+ "mrr": 0.701,
+ "mean_ms": 9.0,
+ "recall5_by_category": {
+  "factual": 1.0,
+  "conceptual": 1.0,
+  "reasoning": 0.867,
+  "comparison": 1.0,
+  "numerical": 1.0,
+  "paraphrase": 0.9,
+  "follow-up": 1.0
+ }
+}

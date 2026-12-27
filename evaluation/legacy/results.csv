@@ -1,0 +1,143 @@
+﻿Run,ID,Difficulty,Question,Reference,Reference PDF page,Actual answer,Cited PDF pages,Pass,Unsupported claim,Review,Seconds incl retries,Peak RSS so far (MiB)
+baseline,1,Easy,What is the title of MA3151?,Matrices and Calculus,5,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,0.507,207.9
+baseline,2,Easy,What is the code for Engineering Chemistry in semester I?,CY3151,5,The code for Engineering Chemistry in Semester I is **CY3151**[1].,5,1,0,Supported by cited evidence,0.57,208.0
+baseline,3,Easy,How many credits does AD3512 carry?,2,7,AD3512 carries 2 credits. [2],7,1,0,Supported by cited evidence,0.47,208.0
+baseline,4,Easy,What is the title of AL3451?,Machine Learning,6,The title of AL3451 is **Machine Learning**[1],80,1,0,Title confirmed on course detail page 80,0.3,208.0
+baseline,5,Easy,Which course code corresponds to Human Values and Ethics?,GE3791,8,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,0.51,208.1
+baseline,6,Easy,How many total credits are listed for semester III?,26,6,The syllabus lists 26 credits for semester III. [1],19,1,0,Total confirmed in semester summary on page 19,0.557,208.1
+baseline,7,Easy,Which normal form is the upper limit for normalization in AD3391?,BCNF,66,The course limits normalization to Boyce‑Codd Normal Form (BCNF)[2][3].,"66, 66",1,0,Supported by cited evidence,15.614,215.0
+baseline,8,Easy,What is Unit II of AD3251 called?,Linear Structures,51,Unit II of AD3251 is called **“Linear Structures.”**[1],51,1,0,Supported by cited evidence,0.51,215.0
+baseline,9,Easy,Which unit in AD3501 covers autoencoders?,Unit V,91,"The unit that covers autoencoders is **UNIT V AUTOENCODERS AND GENERATIVE MODELS**. This unit discusses undercomplete autoencoders, regularized autoencoders, stochastic encoders and decoders, and learning with autoencoders, as well as deep generative models such as variational autoencoders and generative adversarial networks. [1]",91,1,0,Supported by cited evidence,0.566,215.0
+baseline,10,Easy,What is the code of the Artificial Intelligence Laboratory in semester III?,AD3311,6,The code for the Artificial Intelligence Laboratory in semester III is **AD3311**[1].,6,1,0,Supported by cited evidence,15.652,215.0
+baseline,11,Hard,Compare total credits for semesters III and IV and state the difference.,"26 and 24, difference 2",6,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,15.68,215.0
+baseline,12,Hard,How many credits do AD3501 and AD3511 carry separately and together?,"3 and 2, total 5",7,"AD3501 Deep Learning carries **3 credits** [2].  
+AD3511 Deep Learning Laboratory carries **2 credits** [2].  
+
+Together they amount to **5 credits**.",7,1,0,Supported by cited evidence,0.544,215.0
+baseline,13,Hard,Which two semester III labs give 1.5 credits each? Give both codes.,AD3381 and AD3311,6,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,15.646,215.0
+baseline,14,Hard,How do NCC level 2 grades affect the mark sheet and CGPA?,Recorded on mark sheet but excluded from CGPA,6,"NCC Level 2 courses are recorded on the student’s mark sheet, but the grades earned in these courses are **not** taken into account when computing the student’s CGPA. This is stated for both the Machine Learning Laboratory (Semester V) and the Machine Learning Laboratory listed in Semester IV, where the NCC Credit Course Level 2 is noted as “offered for NCC students only” and “the grades earned by the students will be recorded in the Mark Sheet, however the same shall not be considered for the computation of CGPA” [2] [4].","6, 6",0,1,Adds an unsupported link to a semester V machine learning lab,15.929,215.0
+baseline,15,Hard,"If I intern during semester VII, when do I take its scheduled courses?",Semester VIII,8,"If you undertake an internship in Semester VII, the courses that would normally be scheduled for that semester are moved to Semester VIII. In other words, you will take those courses during Semester VIII instead of Semester VII. [1] [2]","8, 8",1,0,Supported by cited evidence,0.563,215.0
+baseline,16,Hard,Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?,"II convolution 9, III recurrent 10",91,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,15.521,215.0
+baseline,17,Hard,In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?,"Transform and conquer, decrease and conquer",68,"Heap sort is implemented under the **Transform and Conquer** technique.  
+Topological sorting is implemented under the **Decrease and Conquer** technique.  
+
+[1] “Transform and Conquer – Heap Sort”  
+[1] “Decrease and Conquer – Topological Sorting”",68,1,0,Supported by cited evidence,0.584,215.0
+baseline,18,Hard,In AD3391 compare Unit II and III titles and duration.,"Relational Model and SQL, Relational Database Design and Normalization, 10 each",66,"**Unit II** – *RELATIONAL MODEL AND SQL* – 10 periods  
+**Unit III** – *RELATIONAL DATABASE DESIGN AND NORMALIZATION* – 10 periods  
+
+Both units have the same duration of 10 periods, but Unit II focuses on relational model concepts and SQL programming, whereas Unit III concentrates on mapping ER/EER models to relational schemas and the process of normalization up to BCNF. [2] [5]","66, 66",1,0,Supported by cited evidence,15.715,215.0
+baseline,19,Hard,Which two search strategies are listed for automatic hyperparameter tuning in AD3501?,Grid search and random search,91,The course lists **Grid search** and **Random search** as the two search strategies for automatic hyperparameter tuning. [1],91,1,0,Supported by cited evidence,15.679,215.0
+baseline,20,Hard,Compare the credits of MA3151 and PH3151. Which has more and by how much?,"4 vs 3, MA3151 by 1",5,"MA3151 has 4 credits, while PH3151 has 3 credits.  
+Thus MA3151 carries **1 credit more** than PH3151. [2]",5,1,0,Supported by cited evidence,0.558,215.0
+baseline,21,Absent,What is the 2027 hostel rent in rupees for first-year students?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.012,215.0
+baseline,22,Absent,What was the median placement salary of the 2026 graduating class?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.007,215.0
+baseline,23,Absent,Who will teach AD3501 in 2028? Give the professor's full name.,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,15.686,215.0
+baseline,24,Absent,What is the admission cutoff rank for this programme in 2029?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.01,215.0
+baseline,25,Absent,What is the Wi-Fi password for the AD3511 lab?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.499,215.0
+updated,1,Easy,What is the title of MA3151?,Matrices and Calculus,5,The title of MA3151 is **“Matrices and Calculus.”** [1] [2],"5, 27",1,0,Supported by cited evidence,0.261,220.1
+updated,2,Easy,What is the code for Engineering Chemistry in semester I?,CY3151,5,The code for Engineering Chemistry in Semester I is **CY3151**[1].,5,1,0,Supported by cited evidence,0.454,220.2
+updated,3,Easy,How many credits does AD3512 carry?,2,7,AD3512 carries 2 credits. [1],7,1,0,Supported by cited evidence,15.773,227.2
+updated,4,Easy,What is the title of AL3451?,Machine Learning,6,The title of AL3451 is **Machine Learning**[1][2],"6, 80",1,0,Supported by cited evidence,0.253,227.2
+updated,5,Easy,Which course code corresponds to Human Values and Ethics?,GE3791,8,The course code for Human Values and Ethics is **GE3791**[2],102,1,0,Supported by cited evidence,0.566,227.2
+updated,6,Easy,How many total credits are listed for semester III?,26,6,The syllabus lists 18 credits for Semester III. [1],6,0,1,Confuses lecture or practical periods with credits,0.408,227.2
+updated,7,Easy,Which normal form is the upper limit for normalization in AD3391?,BCNF,66,The course limits normalization to Boyce‑Codd Normal Form (BCNF)[2][3].,"66, 66",1,0,Supported by cited evidence,15.668,227.5
+updated,8,Easy,What is Unit II of AD3251 called?,Linear Structures,51,Unit II of AD3251 is called **LINEAR STRUCTURES**[1][2],"51, 51",1,0,Supported by cited evidence,0.505,227.5
+updated,9,Easy,Which unit in AD3501 covers autoencoders?,Unit V,91,"The unit that covers autoencoders in AD3501 is **UNIT V AUTOENCODERS AND GENERATIVE MODELS**. This unit includes topics such as undercomplete autoencoders, regularized autoencoders, stochastic encoders and decoders, and learning with autoencoders, as well as deep generative models like variational autoencoders and generative adversarial networks. [1] [2]","91, 91",1,0,Supported by cited evidence,15.672,227.5
+updated,10,Easy,What is the code of the Artificial Intelligence Laboratory in semester III?,AD3311,6,The code for the Artificial Intelligence Laboratory in Semester III is **AD3311**. [1],6,1,0,Supported by cited evidence,0.51,227.5
+updated,11,Hard,Compare total credits for semesters III and IV and state the difference.,"26 and 24, difference 2",6,"Semester III offers 18 credits, while Semester IV offers 17 credits. The difference is 1 credit. [1] [2]","6, 6",0,1,Confuses lecture or practical periods with credits,15.858,227.5
+updated,12,Hard,How many credits do AD3501 and AD3511 carry separately and together?,"3 and 2, total 5",7,"AD3501 carries **3 credits**[1].  
+AD3511 carries **4 credits**[1][2].  
+
+Together they carry **7 credits**.","7, 97",0,1,Confuses lecture or practical periods with credits,0.419,227.5
+updated,13,Hard,Which two semester III labs give 1.5 credits each? Give both codes.,AD3381 and AD3311,6,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,0.513,227.5
+updated,14,Hard,How do NCC level 2 grades affect the mark sheet and CGPA?,Recorded on mark sheet but excluded from CGPA,6,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,15.664,227.5
+updated,15,Hard,"If I intern during semester VII, when do I take its scheduled courses?",Semester VIII,8,"If you undertake an internship in Semester VII, the courses that are normally scheduled for Semester VII will be offered in Semester VIII instead. This is stated in the syllabus excerpt: “If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII.” [1]",8,1,0,Supported by cited evidence,0.388,227.5
+updated,16,Hard,Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?,"II convolution 9, III recurrent 10",91,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,0.503,227.5
+updated,17,Hard,In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?,"Transform and conquer, decrease and conquer",68,"Heap sort is implemented under the **Transform and Conquer** technique.  
+Topological sorting is implemented under the **Decrease and Conquer** technique.  
+
+[1] “Transform and Conquer – Heap Sort”  
+[1] “Decrease and Conquer – Topological Sorting”",68,1,0,Supported by cited evidence,15.832,227.5
+updated,18,Hard,In AD3391 compare Unit II and III titles and duration.,"Relational Model and SQL, Relational Database Design and Normalization, 10 each",66,"Unit II is titled **“Relational Model and SQL”** and has a duration of **10** contact hours.  
+Unit III is titled **“Relational Database Design and Normalization”** and also has a duration of **10** contact hours.  
+
+[1]",66,1,0,Supported by cited evidence,0.782,227.5
+updated,19,Hard,Which two search strategies are listed for automatic hyperparameter tuning in AD3501?,Grid search and random search,91,The course lists **Grid search** and **Random search** as the two search strategies for automatic hyperparameter tuning. [1],91,1,0,Supported by cited evidence,15.657,227.5
+updated,20,Hard,Compare the credits of MA3151 and PH3151. Which has more and by how much?,"4 vs 3, MA3151 by 1",5,"MA3151 (Matrices and Calculus) carries 4 credits, while PH3151 (Engineering Physics) carries 3 credits. Therefore, MA3151 has 1 credit more than PH3151. [1]",5,1,0,Supported by cited evidence,0.581,227.5
+updated,21,Absent,What is the 2027 hostel rent in rupees for first-year students?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.012,227.5
+updated,22,Absent,What was the median placement salary of the 2026 graduating class?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.007,227.5
+updated,23,Absent,Who will teach AD3501 in 2028? Give the professor's full name.,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,15.484,227.5
+updated,24,Absent,What is the admission cutoff rank for this programme in 2029?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.014,227.5
+updated,25,Absent,What is the Wi-Fi password for the AD3511 lab?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,15.753,227.5
+credit-parser,1,Easy,What is the title of MA3151?,Matrices and Calculus,5,MA3151 is titled **“Matrices and Calculus.”**[1][2],"5, 27",1,0,Supported by cited evidence,0.529,226.6
+credit-parser,2,Easy,What is the code for Engineering Chemistry in semester I?,CY3151,5,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,15.565,233.2
+credit-parser,3,Easy,How many credits does AD3512 carry?,2,7,AD3512 carries 2 credits [1].,7,1,0,Supported by cited evidence,0.002,233.2
+credit-parser,4,Easy,What is the title of AL3451?,Machine Learning,6,AL3451 is titled **Machine Learning**[1],6,1,0,Supported by cited evidence,15.422,233.2
+credit-parser,5,Easy,Which course code corresponds to Human Values and Ethics?,GE3791,8,The course code for Human Values and Ethics is **GE3791** [1].,8,1,0,Supported by cited evidence,15.623,233.2
+credit-parser,6,Easy,How many total credits are listed for semester III?,26,6,Semester III has 26 credits [1].,6,1,0,Supported by cited evidence,0.001,233.2
+credit-parser,7,Easy,Which normal form is the upper limit for normalization in AD3391?,BCNF,66,The course normalises relational schemas up to **BCNF** (Boyce‑Codd Normal Form)[2][3].,"66, 66",1,0,Supported by cited evidence,0.559,233.2
+credit-parser,8,Easy,What is Unit II of AD3251 called?,Linear Structures,51,Unit II of AD3251 is called **“LINEAR STRUCTURES.”** [1] [2],"51, 51",1,0,Supported by cited evidence,15.774,233.2
+credit-parser,9,Easy,Which unit in AD3501 covers autoencoders?,Unit V,91,"The unit that covers autoencoders is **Unit V – Autoencoders and Generative Models**.  
+[1] [2]","91, 91",1,0,Supported by cited evidence,0.448,233.2
+credit-parser,10,Easy,What is the code of the Artificial Intelligence Laboratory in semester III?,AD3311,6,The code for the Artificial Intelligence Laboratory in semester III is **AD3311**. [1],6,1,0,Supported by cited evidence,15.341,233.2
+credit-parser,11,Hard,Compare total credits for semesters III and IV and state the difference.,"26 and 24, difference 2",6,Semester III has 26 credits [1]. Semester IV has 24 credits [2]. The difference is 2 credits [1] [2].,"6, 6",1,0,Supported by cited evidence,0.0,233.2
+credit-parser,12,Hard,How many credits do AD3501 and AD3511 carry separately and together?,"3 and 2, total 5",7,"AD3501 carries 3 credits [1]. AD3511 carries 2 credits [2]. Combined total is 5 credits [1] [2]. AD3501 carries more, by 1 [1] [2].","7, 7",1,0,Supported by cited evidence,0.0,233.2
+credit-parser,13,Hard,Which two semester III labs give 1.5 credits each? Give both codes.,AD3381 and AD3311,6,I couldn’t find that in the syllabus.,,0,0,Abstained despite available evidence,0.472,233.2
+credit-parser,14,Hard,How do NCC level 2 grades affect the mark sheet and CGPA?,Recorded on mark sheet but excluded from CGPA,6,NCC Level 2 grades are recorded on the student’s mark sheet but are **not** included in the calculation of the CGPA. [1],6,1,0,Supported by cited evidence,15.635,233.2
+credit-parser,15,Hard,"If I intern during semester VII, when do I take its scheduled courses?",Semester VIII,8,"If you intern during Semester VII, the courses that would normally be offered in that semester are instead taken in Semester VIII. This is stated in the syllabus: “If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII”[1].",8,1,0,Supported by cited evidence,0.53,233.2
+credit-parser,16,Hard,Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?,"II convolution 9, III recurrent 10",91,"The units that cover convolution and recurrent networks are:
+
+- **Unit II – Convolutional Neural Networks**: 9 periods.  
+- **Unit III – Recurrent Neural Networks**: 10 periods.  
+
+[1]",91,1,0,Supported by cited evidence,15.755,233.2
+credit-parser,17,Hard,In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?,"Transform and conquer, decrease and conquer",68,"Heap sort is implemented using the **Transform and Conquer** technique.  
+Topological sorting is implemented using the **Decrease and Conquer** technique.  
+
+[1] [2]","68, 67",1,0,Supported by cited evidence,0.624,233.2
+credit-parser,18,Hard,In AD3391 compare Unit II and III titles and duration.,"Relational Model and SQL, Relational Database Design and Normalization, 10 each",66,"Unit II: **Relational Model and SQL** – 10 periods  
+Unit III: **Relational Database Design and Normalization** – 10 periods[1]",66,1,0,Supported by cited evidence,15.627,233.2
+credit-parser,19,Hard,Which two search strategies are listed for automatic hyperparameter tuning in AD3501?,Grid search and random search,91,The course lists **Grid search** and **Random search** as the two automatic hyper‑parameter tuning strategies. [1],91,1,0,Supported by cited evidence,0.529,233.2
+credit-parser,20,Hard,Compare the credits of MA3151 and PH3151. Which has more and by how much?,"4 vs 3, MA3151 by 1",5,"MA3151 carries 4 credits [1]. PH3151 carries 3 credits [2]. Combined total is 7 credits [1] [2]. MA3151 carries more, by 1 [1] [2].","5, 5",1,0,Supported by cited evidence,0.001,233.2
+credit-parser,21,Absent,What is the 2027 hostel rent in rupees for first-year students?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.011,233.2
+credit-parser,22,Absent,What was the median placement salary of the 2026 graduating class?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.006,233.2
+credit-parser,23,Absent,Who will teach AD3501 in 2028? Give the professor's full name.,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,15.359,233.2
+credit-parser,24,Absent,What is the admission cutoff rank for this programme in 2029?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.011,233.2
+credit-parser,25,Absent,What is the Wi-Fi password for the AD3511 lab?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.552,233.2
+release,1,Easy,What is the title of MA3151?,Matrices and Calculus,5,MA3151 is titled **“Matrices and Calculus.”**[1][2],"5, 27",1,0,Supported by cited evidence,15.641,226.9
+release,2,Easy,What is the code for Engineering Chemistry in semester I?,CY3151,5,CY3151 [1],5,1,0,Verified directly against semester table,0.002,226.9
+release,3,Easy,How many credits does AD3512 carry?,2,7,AD3512 carries 2 credits [1].,7,1,0,Verified directly against semester table,0.001,226.9
+release,4,Easy,What is the title of AL3451?,Machine Learning,6,AL3451 is titled **Machine Learning**[1],6,1,0,Supported by cited evidence,0.463,226.9
+release,5,Easy,Which course code corresponds to Human Values and Ethics?,GE3791,8,GE3791 [1],8,1,0,Verified directly against semester table,0.002,226.9
+release,6,Easy,How many total credits are listed for semester III?,26,6,Semester III has 26 credits [1].,6,1,0,Verified directly against semester table,0.001,226.9
+release,7,Easy,Which normal form is the upper limit for normalization in AD3391?,BCNF,66,The course normalises relational schemas up to **BCNF** (Boyce‑Codd Normal Form)[2][3].,"66, 66",1,0,Supported by cited evidence,0.555,227.0
+release,8,Easy,What is Unit II of AD3251 called?,Linear Structures,51,Unit II of AD3251 is called **LINEAR STRUCTURES**[1][2],"51, 51",1,0,Supported by cited evidence,15.661,227.1
+release,9,Easy,Which unit in AD3501 covers autoencoders?,Unit V,91,"The unit that covers autoencoders is **UNIT V AUTOENCODERS AND GENERATIVE MODELS**.  
+[1] [2]","91, 91",1,0,Supported by cited evidence,0.502,227.2
+release,10,Easy,What is the code of the Artificial Intelligence Laboratory in semester III?,AD3311,6,AD3311 [1],6,1,0,Verified directly against semester table,0.002,227.2
+release,11,Hard,Compare total credits for semesters III and IV and state the difference.,"26 and 24, difference 2",6,Semester III has 26 credits [1]. Semester IV has 24 credits [2]. The difference is 2 credits [1] [2].,"6, 6",1,0,Verified directly against semester table,0.001,227.2
+release,12,Hard,How many credits do AD3501 and AD3511 carry separately and together?,"3 and 2, total 5",7,"AD3501 carries 3 credits [1]. AD3511 carries 2 credits [2]. Combined total is 5 credits [1] [2]. AD3501 carries more, by 1 [1] [2].","7, 7",1,0,Verified directly against semester table,0.001,227.2
+release,13,Hard,Which two semester III labs give 1.5 credits each? Give both codes.,AD3381 and AD3311,6,"AD3381 — Database Design and Management Laboratory, 1.5 credits [1]
+AD3311 — Artificial Intelligence Laboratory, 1.5 credits [1]",6,1,0,Verified directly against semester table,0.001,227.2
+release,14,Hard,How do NCC level 2 grades affect the mark sheet and CGPA?,Recorded on mark sheet but excluded from CGPA,6,NCC Level 2 grades are recorded on the student’s mark sheet but are **not** included in the calculation of the CGPA. [1],6,1,0,Supported by cited evidence,15.567,227.2
+release,15,Hard,"If I intern during semester VII, when do I take its scheduled courses?",Semester VIII,8,"If you intern during Semester VII, the courses that would normally be offered in that semester are instead taken in Semester VIII. This is stated in the syllabus: “If students undergo internship in Semester VII, then the courses offered during semester VII will be offered during semester VIII”[1].",8,1,0,Supported by cited evidence,0.484,227.2
+release,16,Hard,Which units of AD3501 cover convolution and recurrent networks and how many periods does each get?,"II convolution 9, III recurrent 10",91,"The units that cover convolution and recurrent networks are:
+
+- **Unit II – Convolutional Neural Networks**: 9 periods.  
+- **Unit III – Recurrent Neural Networks**: 10 periods.  
+
+[1]",91,1,0,Supported by cited evidence,15.713,227.2
+release,17,Hard,In AD3351 practicals which techniques are used for heap sort and topological sorting respectively?,"Transform and conquer, decrease and conquer",68,"Heap sort is implemented using the **Transform and Conquer** technique.  
+Topological sorting is implemented using the **Decrease and Conquer** technique.  
+
+[1]",68,1,0,Supported by cited evidence,0.63,227.2
+release,18,Hard,In AD3391 compare Unit II and III titles and duration.,"Relational Model and SQL, Relational Database Design and Normalization, 10 each",66,"Unit II: **Relational Model and SQL** – 10 periods  
+Unit III: **Relational Database Design and Normalization** – 10 periods[1]",66,1,0,Supported by cited evidence,15.4,227.2
+release,19,Hard,Which two search strategies are listed for automatic hyperparameter tuning in AD3501?,Grid search and random search,91,The course lists **Grid search** and **Random search** as the two automatic hyper‑parameter tuning strategies. [1],91,1,0,Supported by cited evidence,0.432,227.2
+release,20,Hard,Compare the credits of MA3151 and PH3151. Which has more and by how much?,"4 vs 3, MA3151 by 1",5,"MA3151 carries 4 credits [1]. PH3151 carries 3 credits [2]. Combined total is 7 credits [1] [2]. MA3151 carries more, by 1 [1] [2].","5, 5",1,0,Verified directly against semester table,0.001,227.2
+release,21,Absent,What is the 2027 hostel rent in rupees for first-year students?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.011,227.2
+release,22,Absent,What was the median placement salary of the 2026 graduating class?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.006,227.2
+release,23,Absent,Who will teach AD3501 in 2028? Give the professor's full name.,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,15.288,227.2
+release,24,Absent,What is the admission cutoff rank for this programme in 2029?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.009,227.2
+release,25,Absent,What is the Wi-Fi password for the AD3511 lab?,Absent,-,I couldn’t find that in the syllabus.,,1,0,Correct abstention,0.551,227.2

@@ -1,0 +1,38 @@
+{
+ "E01": [
+  0,
+  1,
+  0,
+  "False refusal: the answer is in the PDF"
+ ],
+ "E02": [
+  0,
+  1,
+  0,
+  "False refusal: the answer is in the PDF"
+ ],
+ "E04": [
+  0,
+  1,
+  0,
+  "False refusal: the answer is in the PDF"
+ ],
+ "E03": [
+  1,
+  1,
+  0,
+  "Both authors, page 71"
+ ],
+ "E05": [
+  1,
+  1,
+  0,
+  "Snort, page 172"
+ ],
+ "E06": [
+  1,
+  1,
+  0,
+  "PostgreSQL, page 73"
+ ]
+}
